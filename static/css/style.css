@@ -1,0 +1,50 @@
+/* OWT Tower Review project page (same base as the FLOAT family pages) */
+
+:root {
+  --ink: #333333;
+  --ink-2: #555555;
+  --navy: #294366;
+  --red: #b02c27;
+  --teal: #7cc0cd;
+}
+
+.publication-title { font-weight: 700; line-height: 1.2; }
+.publication-authors a { color: #1d3557; }
+.publication-links .button { margin: 0.25rem; }
+.box { height: 100%; }
+pre code { font-size: 0.85rem; }
+.hero.is-light img { border-radius: 8px; }
+
+.eyebrow { display:inline-block; font-size:0.72rem; font-weight:700; letter-spacing:0.08em;
+           text-transform:uppercase; color:var(--ink-2); }
+.venue { margin-top:0.6rem; font-weight:600; color:var(--navy); }
+
+.take-grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:1.25rem; }
+.take-card { border-top:5px solid var(--navy); }
+.take-card.is-ai { border-top-color: var(--red); }
+.take-card .key { font-size:1.6rem; font-weight:700; line-height:1.15; color:var(--navy); margin:0.3rem 0 0.4rem; }
+.take-card.is-ai .key { color: var(--red); }
+
+.ai-grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:1rem; }
+.ai-card { border-left:4px solid var(--red); padding:1rem 1.1rem; }
+.ai-card .num { font-size:0.75rem; font-weight:700; letter-spacing:0.08em; color:var(--red); }
+.ai-card h3 { font-size:1rem; font-weight:700; color:var(--navy); margin:0.2rem 0 0.4rem; }
+.ai-card p { font-size:0.88rem; color:var(--ink); }
+
+.fig-grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:1.25rem; align-items:start; }
+figure figcaption { margin-top:0.5rem; text-align:center; font-size:0.85rem; color:#4a5568; }
+figure img { width:100%; height:auto; display:block; border-radius:6px; }
+
+.family-grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:1.25rem; }
+.family-card { border-top:5px solid var(--navy); display:flex; flex-direction:column; }
+.family-card .logo { height:52px; width:auto; max-width:100%; object-fit:contain; object-position:left; margin:0.25rem 0 0.75rem; }
+.family-card .buttons { margin-top:auto; padding-top:0.6rem; }
+
+.logo-row { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:1.4rem 2rem; }
+.logo-row img { height:42px; width:auto; max-width:40vw; object-fit:contain; }
+
+@media (max-width: 1023px) { .ai-grid { grid-template-columns:repeat(2, 1fr); } }
+@media (max-width: 768px) {
+  .take-grid, .family-grid, .fig-grid, .ai-grid { grid-template-columns:1fr; }
+  .section { padding-left:16px; padding-right:16px; }
+}

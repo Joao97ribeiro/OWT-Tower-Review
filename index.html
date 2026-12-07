@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OWT Tower Review</title>
+  <meta name="description" content="Offshore wind turbine tower design and optimization: a review and AI-driven future directions (Applied Energy 397, 126294, 2025).">
+  <meta property="og:title" content="Offshore Wind Turbine Tower Design and Optimization: A Review and AI-Driven Future Directions">
+  <meta property="og:description" content="Background, the tower's role in upscaling, a review of 32 optimization studies, and seven AI-driven future directions.">
+  <meta property="og:image" content="static/images/overview.png">
+  <link rel="icon" type="image/png" href="static/logos/logo_float.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<section class="hero is-light">
+  <div class="hero-body has-text-centered">
+    <div class="container is-max-desktop">
+      <p class="eyebrow" style="margin-bottom:0.6rem;">Review paper &middot; FLOAT family</p>
+      <h1 class="title is-2 publication-title" style="margin-bottom:1.5rem;">
+        Offshore Wind Turbine Tower Design and Optimization: A Review and AI-Driven Future Directions
+      </h1>
+      <div class="is-size-5 publication-authors">
+        <span class="author-block"><a href="mailto:jpar@mit.edu">João Alves Ribeiro</a><sup>1,2</sup>,</span>
+        <span class="author-block">Bruno Alves Ribeiro<sup>3,4</sup>,</span>
+        <span class="author-block">Francisco Pimenta<sup>5</sup>,</span>
+        <span class="author-block">Sérgio M. O. Tavares<sup>6</sup>,</span>
+        <span class="author-block">Jie Zhang<sup>7</sup>,</span>
+        <span class="author-block"><a href="mailto:faez@mit.edu">Faez Ahmed</a><sup>1</sup></span>
+      </div>
+      <div class="is-size-6 publication-affiliations" style="margin-top:0.4rem;">
+        <span><sup>1</sup>MIT</span> &nbsp;
+        <span><sup>2</sup>LAETA-INEGI, University of Porto</span> &nbsp;
+        <span><sup>3</sup>TU Delft</span> &nbsp;
+        <span><sup>4</sup>Brown University</span> &nbsp;
+        <span><sup>5</sup>CONSTRUCT, University of Porto</span> &nbsp;
+        <span><sup>6</sup>TEMA, University of Aveiro</span> &nbsp;
+        <span><sup>7</sup>University of Texas at Dallas</span>
+      </div>
+      <p class="is-size-6 venue">Applied Energy, vol. 397, 126294 (2025)</p>
+
+      <div class="publication-links" style="margin-top:1.5rem;">
+        <a href="https://doi.org/10.1016/j.apenergy.2025.126294" class="button is-rounded is-dark">
+          <span class="icon"><i class="fas fa-file-pdf"></i></span><span>Paper</span>
+        </a>
+        <a href="#video" class="button is-rounded is-dark">
+          <span class="icon"><i class="fas fa-play"></i></span><span>Video</span>
+        </a>
+        <a href="https://joao97ribeiro.github.io/FLOAT-family/" class="button is-rounded is-dark">
+          <span class="icon"><i class="fas fa-sitemap"></i></span><span>FLOAT family</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VIDEO ============ -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <figure id="video" style="margin:0;">
+      <video controls preload="metadata" playsinline poster="static/videos/review_poster.jpg"
+             style="width:100%;border-radius:8px;display:block;background:#000;">
+        <source src="static/videos/review_explainer.mp4" type="video/mp4">
+      </video>
+      <figcaption>The review in a few minutes: why towers matter for upscaling, what 32 optimization studies did, and where AI can take tower design next.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ ABSTRACT ============ -->
+<section class="section has-background-light">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3">Abstract</h2>
+    <div class="content has-text-justified">
+      <p>Offshore wind energy leverages the high intensity and consistency of oceanic winds, playing a critical role in accelerating the global transition to renewable energy. As energy demands grow, larger turbines are required to optimize power generation and reduce the Levelized Cost of Energy (LCoE), which represents the average cost of electricity over a project's lifetime. However, upscaling turbines introduces significant engineering challenges, particularly in the design of supporting structures, especially towers. These towers must withstand the increased loads imposed by larger turbines while maintaining structural integrity, cost-effectiveness, and transportability, making them essential to the success of offshore wind projects.</p>
+      <p>This paper presents a comprehensive review of the latest advancements and challenges and future directions driven by Artificial Intelligence (AI) in the design optimization of Offshore Wind Turbine (OWT) structures, with particular emphasis on towers. It provides an in-depth background on key areas such as design types, methodologies, analysis techniques, monitoring systems, Digital Twin (DT) technologies, software tools, standards, reference turbines, economic considerations, and optimization strategies. The paper also provides a state-of-the-art review of optimization studies related to tower design optimization, presenting a detailed examination of turbine types, software tools, load conditions, optimization methodologies, design variables and constraints, analysis techniques, and key findings used in each study, motivating future research to refine design approaches for effective turbine upscaling and improved efficiency.</p>
+      <p>Lastly, the paper explores future directions where AI can revolutionize tower design optimization, fostering the development of more efficient, scalable, and sustainable structures. By addressing the challenges of upscaling and supporting the growth of renewable energy, this work contributes to shaping the future of offshore wind turbine towers and large-scale infrastructure.</p>
+    </div>
+    <figure style="margin-top:1.5rem;">
+      <img src="static/images/overview.png" alt="Overview of the review: background, offshore tower upscaling, optimization studies review and AI-driven future directions" loading="lazy">
+      <figcaption>Structure of the review: background (blue), offshore tower upscaling and the optimization studies review (teal), and seven AI-driven future directions (red).</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ KEY TAKEAWAYS ============ -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered" style="margin-bottom:2rem;">Key Takeaways</h2>
+    <div class="take-grid">
+      <div class="box take-card">
+        <span class="eyebrow">Upscaling</span>
+        <p class="key">Towers drive the cost of upscaling</p>
+        <p>From 5 MW to 20 MW, the tower's share of turbine mass grows from 55.4% to 70.6%, and its cost share from 7.0% to 15.6%, the largest cost impact of any component.</p>
+      </div>
+      <div class="box take-card">
+        <span class="eyebrow">Literature review</span>
+        <p class="key">32 optimization studies</p>
+        <p>15 on onshore towers, 10 on offshore towers and 7 on topology optimization of offshore foundations, compared by turbine, software, loads, method, design variables, constraints and analyses.</p>
+      </div>
+      <div class="box take-card">
+        <span class="eyebrow">Common practice</span>
+        <p class="key">Mass minimization on the NREL 5 MW</p>
+        <p>Most studies minimize the mass of tubular steel towers on the NREL 5 MW reference turbine, varying diameters and section thicknesses under stress, frequency, deflection and buckling constraints.</p>
+      </div>
+      <div class="box take-card">
+        <span class="eyebrow">Gap</span>
+        <p class="key">Fatigue in only 11 of 32</p>
+        <p>Minimum fatigue life constraints appear in about 34% of the reviewed studies (11 out of 32), even though towers must endure repeated loading cycles over their lifetime.</p>
+      </div>
+      <div class="box take-card is-ai" style="grid-column:1 / -1;">
+        <span class="eyebrow">Outlook</span>
+        <p class="key">Seven AI-driven directions</p>
+        <p>Datasets, surrogate models, multiphysics simulations, digital twins, generative AI, materials and manufacturing, and tower design within wind farms, aimed at higher design efficiency and lower computational cost for resilient, scalable towers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AI DIRECTIONS ============ -->
+<section class="section has-background-light">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered" style="margin-bottom:2rem;">Seven AI-Driven Future Directions</h2>
+    <div class="ai-grid">
+      <div class="box ai-card"><span class="num">01</span><h3>Datasets</h3><p>Hybrid datasets that combine physics-based synthetic simulations with real-world measurements.</p></div>
+      <div class="box ai-card"><span class="num">02</span><h3>Surrogate models</h3><p>Physics-embedded learning, such as PINNs and operator learning, for fast and accurate structural analysis.</p></div>
+      <div class="box ai-card"><span class="num">03</span><h3>Multiphysics simulations</h3><p>Physics-guided learning for coupled problems such as fluid-structure interaction in floating turbines.</p></div>
+      <div class="box ai-card"><span class="num">04</span><h3>Digital twins</h3><p>Adaptive, data-driven twins that link simulation and monitoring for predictive maintenance.</p></div>
+      <div class="box ai-card"><span class="num">05</span><h3>Generative AI</h3><p>GANs and VAEs that explore diverse tower designs under fatigue, strength, stress and buckling constraints.</p></div>
+      <div class="box ai-card"><span class="num">06</span><h3>Materials and manufacturing</h3><p>AI-driven discovery of lightweight, high-strength materials and 3D printing of complex tower geometries.</p></div>
+      <div class="box ai-card"><span class="num">07</span><h3>Wind farms</h3><p>Tower height, diameter, wall thickness and taper tailored to wake effects, combining CFD with machine learning.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FIGURES ============ -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3">Figures</h2>
+    <div class="fig-grid">
+      <figure>
+        <img src="static/images/tower_types.png" alt="Types of wind turbine tower design" loading="lazy">
+        <figcaption>Tower design types: lattice, tubular steel, concrete and hybrid.</figcaption>
+      </figure>
+      <figure>
+        <img src="static/images/support_types.png" alt="Types of support structures for wind turbines" loading="lazy">
+        <figcaption>Support structures: (a) concrete slab onshore; offshore (b) gravity, (c) monopile, (d) suction bucket, (e) tripod, (f) jacket, (g) floating.</figcaption>
+      </figure>
+      <figure>
+        <img src="static/images/upscaling_mass.png" alt="Component mass distribution from 5 to 20 MW" loading="lazy">
+        <figcaption>Component mass share from 5 to 20 MW: the tower grows from 55.4% to 70.6% (adapted from Ashuri et al., 2016).</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FLOAT FAMILY ============ -->
+<section class="section has-background-light">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3">Part of the FLOAT family</h2>
+    <p style="margin-bottom:1.5rem;">This review sets the background and the AI roadmap for the FLOAT family of physics and AI tools for floating offshore wind turbine towers. <a href="https://joao97ribeiro.github.io/FLOAT-family/">See the whole family</a>.</p>
+    <div class="family-grid">
+      <div class="box family-card">
+        <img class="logo" src="static/logos/logo_float.png" alt="FLOAT logo">
+        <p><b>FLOAT</b>: fatigue-aware design optimization of floating offshore wind turbine towers.</p>
+        <div class="buttons"><a class="button is-small is-rounded is-dark" href="https://joao97ribeiro.github.io/FLOAT/"><span class="icon"><i class="fas fa-globe"></i></span><span>Project page</span></a></div>
+      </div>
+      <div class="box family-card">
+        <img class="logo" src="static/logos/logo_floatbench.png" alt="FLOATBench logo">
+        <p><b>FLOATBench</b>: an open benchmark for learning tower fatigue damage from simulations.</p>
+        <div class="buttons"><a class="button is-small is-rounded is-dark" href="https://joao97ribeiro.github.io/FLOATBench/"><span class="icon"><i class="fas fa-globe"></i></span><span>Project page</span></a></div>
+      </div>
+      <div class="box family-card">
+        <img class="logo" src="static/logos/logo_neurofloat.png" alt="NeuroFLOAT logo">
+        <p><b>NeuroFLOAT</b>: reducing the number of simulations needed for tower fatigue assessment.</p>
+        <div class="buttons"><a class="button is-small is-rounded is-dark" href="https://joao97ribeiro.github.io/NeuroFLOAT/"><span class="icon"><i class="fas fa-globe"></i></span><span>Project page</span></a></div>
+      </div>
+      <div class="box family-card">
+        <img class="logo" src="static/logos/logo_floatsense.png" alt="FLOATSense logo">
+        <p><b>FLOATSense</b>: reconstructing tower bending moments from a tower-top accelerometer and SCADA signals.</p>
+        <div class="buttons"><a class="button is-small is-rounded is-dark" href="https://joao97ribeiro.github.io/FLOATSense/"><span class="icon"><i class="fas fa-globe"></i></span><span>Project page</span></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CITATION ============ -->
+<section class="section" id="BibTeX">
+  <div class="container is-max-desktop">
+    <div class="level is-mobile" style="margin-bottom:1rem;">
+      <div class="level-left">
+        <h2 class="title is-3" style="margin-bottom:0;">Citation</h2>
+      </div>
+      <div class="level-right">
+        <button id="copy-bibtex" class="button is-rounded is-dark" title="Copy BibTeX to clipboard">
+          <span class="icon"><i class="fas fa-copy"></i></span><span>Copy BibTeX</span>
+        </button>
+      </div>
+    </div>
+    <div class="bibtex-block">
+      <pre style="white-space:pre-wrap;"><code id="bibtex-content">@article{ALVESRIBEIRO2025126294,
+  title={Offshore wind turbine tower design and optimization: A review and AI-driven future directions},
+  journal={Applied Energy},
+  volume={397},
+  pages={126294},
+  year={2025},
+  doi={10.1016/j.apenergy.2025.126294},
+  author={Jo{\~a}o {Alves Ribeiro} and Bruno {Alves Ribeiro} and Francisco Pimenta and S{\'e}rgio {M.O. Tavares} and Jie Zhang and Faez Ahmed}
+}</code></pre>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACKNOWLEDGEMENTS ============ -->
+<section class="section has-background-light">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3">Acknowledgements</h2>
+    <div class="content has-text-justified">
+      <p>João Alves Ribeiro acknowledges funding from the Luso-American Development Foundation (FLAD) and the FCT doctoral grant SFRH/BD/151364/2021 (<a href="https://doi.org/10.54499/SFRH/BD/151364/2021">10.54499/SFRH/BD/151364/2021</a>) under the MIT Portugal Program. Bruno Alves Ribeiro acknowledges FCT doctoral grant 2021/08659/BD. Francisco Pimenta acknowledges project 2022.08120.PTDC, M4WIND (<a href="https://doi.org/10.54499/2022.08120.PTDC">10.54499/2022.08120.PTDC</a>) and UID/ECI/04708/2020 CONSTRUCT, funded by FCT/MCTES (PIDDAC).</p>
+    </div>
+    <div class="logo-row" style="margin-top:1.5rem;">
+      <img src="static/logos/logo_mitportugal.png" alt="MIT Portugal">
+      <img src="static/logos/logo_fct.png" alt="FCT">
+      <img src="static/logos/partner_mit.png" alt="MIT">
+      <img src="static/logos/partner_decode.png" alt="DeCoDE Lab">
+      <img src="static/logos/partner_feup.png" alt="FEUP, University of Porto">
+      <img src="static/logos/partner_uaveiro_side.png" alt="University of Aveiro">
+      <img src="static/logos/partner_tudelft.png" alt="TU Delft">
+      <img src="static/logos/partner_brown.png" alt="Brown University">
+      <img src="static/logos/partner_utd.png" alt="University of Texas at Dallas">
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="content has-text-centered">
+    <p>Page template adapted from the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template">Academic Project Page Template</a>. Source on <a href="https://github.com/Joao97ribeiro/OWT-Tower-Review">GitHub</a>.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('copy-bibtex').addEventListener('click', function () {
+    var btn = this, text = document.getElementById('bibtex-content').innerText;
+    var done = function () {
+      var label = btn.querySelector('span:last-child');
+      label.textContent = 'Copied!';
+      setTimeout(function () { label.textContent = 'Copy BibTeX'; }, 1500);
+    };
+    if (navigator.clipboard) { navigator.clipboard.writeText(text).then(done); }
+    else {
+      var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta);
+      ta.select(); document.execCommand('copy'); document.body.removeChild(ta); done();
+    }
+  });
+</script>
+</body>
+</html>
