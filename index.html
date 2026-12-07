@@ -11,10 +11,10 @@
   <link rel="icon" type="image/png" href="static/logos/logo_float.png">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="static/css/style.css">
+  <link rel="stylesheet" href="static/css/style.css?v=202612071200">
   <script defer src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
-  <script defer src="static/js/data.js?v=202612070700"></script>
-  <script defer src="static/js/app.js?v=202612070700"></script>
+  <script defer src="static/js/data.js?v=202612071200"></script>
+  <script defer src="static/js/app.js?v=202612071200"></script>
 </head>
 <body>
 
@@ -83,7 +83,7 @@
       <p>Lastly, the paper explores future directions where AI can revolutionize tower design optimization, fostering the development of more efficient, scalable, and sustainable structures. By addressing the challenges of upscaling and supporting the growth of renewable energy, this work contributes to shaping the future of offshore wind turbine towers and large-scale infrastructure.</p>
     </div>
     <figure style="margin-top:1.5rem;">
-      <img src="static/images/overview.png" alt="Overview of the review: background, offshore tower upscaling, optimization studies review and AI-driven future directions" loading="lazy">
+      <img src="static/images/overview.png" alt="Overview of the review: background, offshore tower upscaling, optimization studies review and AI-driven future directions">
       <figcaption>Structure of the review: background (blue), offshore tower upscaling and the optimization studies review (teal), and seven AI-driven future directions (red).</figcaption>
     </figure>
   </div>
@@ -129,8 +129,14 @@
     <h2 class="title is-3 has-text-centered" style="margin-bottom:0.5rem;">Explore the 32 Studies</h2>
     <p class="has-text-centered explore-lead">Counts from the review's study tables. Pick a category and a group; hover a bar for the numbers.</p>
     <div class="box explore-box">
-      <div class="seg" id="study-cats" role="group" aria-label="Category"></div>
-      <div class="seg seg-groups" id="study-groups" role="group" aria-label="Group"></div>
+      <div class="ctrl-row">
+        <span class="ctrl-label" id="study-cats-label">Category</span>
+        <div class="seg seg-scroll" id="study-cats" role="group" aria-labelledby="study-cats-label"></div>
+      </div>
+      <div class="ctrl-row">
+        <span class="ctrl-label" id="study-groups-label">Group</span>
+        <div class="buttons has-addons seg-addons" id="study-groups" role="group" aria-labelledby="study-groups-label"></div>
+      </div>
       <p class="explore-note" id="study-note"></p>
       <div id="study-plot" class="plot" aria-label="Number of studies by category"></div>
     </div>
@@ -159,13 +165,13 @@
   <div class="container is-max-desktop">
     <h2 class="title is-3 has-text-centered" style="margin-bottom:2rem;">Seven AI-Driven Future Directions</h2>
     <div class="ai-grid">
-      <div class="box ai-card"><span class="num">01</span><h3>Datasets</h3><p>Hybrid datasets that combine physics-based synthetic simulations with real-world measurements.</p></div>
-      <div class="box ai-card"><span class="num">02</span><h3>Surrogate models</h3><p>Physics-embedded learning, such as PINNs and operator learning, for fast and accurate structural analysis.</p></div>
-      <div class="box ai-card"><span class="num">03</span><h3>Multiphysics simulations</h3><p>Physics-guided learning for coupled problems such as fluid-structure interaction in floating turbines.</p></div>
-      <div class="box ai-card"><span class="num">04</span><h3>Digital twins</h3><p>Adaptive, data-driven twins that link simulation and monitoring for predictive maintenance.</p></div>
-      <div class="box ai-card"><span class="num">05</span><h3>Generative AI</h3><p>GANs and VAEs that explore diverse tower designs under fatigue, strength, stress and buckling constraints.</p></div>
-      <div class="box ai-card"><span class="num">06</span><h3>Materials and manufacturing</h3><p>AI-driven discovery of lightweight, high-strength materials and 3D printing of complex tower geometries.</p></div>
-      <div class="box ai-card"><span class="num">07</span><h3>Wind farms</h3><p>Tower height, diameter, wall thickness and taper tailored to wake effects, combining CFD with machine learning.</p></div>
+      <div class="box ai-card"><span class="ai-icon c-navy" aria-hidden="true"><i class="fas fa-database"></i></span><span class="num">01</span><h3>Datasets</h3><p>Hybrid datasets that combine physics-based synthetic simulations with real-world measurements.</p></div>
+      <div class="box ai-card"><span class="ai-icon c-red" aria-hidden="true"><i class="fas fa-gauge-high"></i></span><span class="num">02</span><h3>Surrogate models</h3><p>Physics-embedded learning, such as PINNs and operator learning, for fast and accurate structural analysis.</p></div>
+      <div class="box ai-card"><span class="ai-icon c-teal" aria-hidden="true"><i class="fas fa-water"></i></span><span class="num">03</span><h3>Multiphysics simulations</h3><p>Physics-guided learning for coupled problems such as fluid-structure interaction in floating turbines.</p></div>
+      <div class="box ai-card"><span class="ai-icon c-teal2" aria-hidden="true"><i class="fas fa-clone"></i></span><span class="num">04</span><h3>Digital twins</h3><p>Adaptive, data-driven twins that link simulation and monitoring for predictive maintenance.</p></div>
+      <div class="box ai-card"><span class="ai-icon c-navy" aria-hidden="true"><i class="fas fa-shapes"></i></span><span class="num">05</span><h3>Generative AI</h3><p>GANs and VAEs that explore diverse tower designs under fatigue, strength, stress and buckling constraints.</p></div>
+      <div class="box ai-card"><span class="ai-icon c-grey" aria-hidden="true"><i class="fas fa-cubes"></i></span><span class="num">06</span><h3>Materials and manufacturing</h3><p>AI-driven discovery of lightweight, high-strength materials and 3D printing of complex tower geometries.</p></div>
+      <div class="box ai-card"><span class="ai-icon c-red" aria-hidden="true"><i class="fas fa-fan"></i></span><span class="num">07</span><h3>Wind farms</h3><p>Tower height, diameter, wall thickness and taper tailored to wake effects, combining CFD with machine learning.</p></div>
     </div>
   </div>
 </section>
@@ -178,109 +184,105 @@
     <h3 class="fig-group">Tower, support structure and load types</h3>
     <div class="fig-grid">
       <figure>
-        <a href="static/figures/towers_type.png" target="_blank" rel="noopener"><img src="static/figures/towers_type.png" alt="Types of design for wind turbine towers" loading="lazy"></a>
+        <a href="static/figures/towers_type.png" target="_blank" rel="noopener"><img src="static/figures/towers_type.png" alt="Types of design for wind turbine towers"></a>
         <figcaption>Types of design for wind turbine towers: (a) Lattice, (b) Tubular Steel, (c) Concrete, and (d) Hybrid.</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/support_types.png" target="_blank" rel="noopener"><img src="static/figures/support_types.png" alt="Types of support structures for onshore and offshore wind turbines" loading="lazy"></a>
-        <figcaption>Types of support structures for wind turbines, Onshore: (a) Concrete Slab; and Offshore: (b) Gravity, (c) Monopile, (d) Suction Bucket, (e) Tripod, (f) Jacket, and (g) Floating.</figcaption>
-      </figure>
-      <figure>
-        <a href="static/figures/floating_types.png" target="_blank" rel="noopener"><img src="static/figures/floating_types.png" alt="Types of floating support structures" loading="lazy"></a>
+        <a href="static/figures/floating_types.png" target="_blank" rel="noopener"><img src="static/figures/floating_types.png" alt="Types of floating support structures"></a>
         <figcaption>Types of support structures for floating offshore wind turbines: (a) Semi-submersible, (b) Spar Buoy, (c) Tension-Leg Platform, and (d) Barge.</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/tower_loads.png" target="_blank" rel="noopener"><img src="static/figures/tower_loads.png" alt="Types of loads on a wind turbine tower" loading="lazy"></a>
+        <a href="static/figures/tower_loads.png" target="_blank" rel="noopener"><img src="static/figures/tower_loads.png" alt="Types of loads on a wind turbine tower"></a>
         <figcaption>Types of loads on a wind turbine tower: wind loads, aerodynamics loads, hydrodynamic loads, gravitational loads, and in some cases, ice loads and earthquake effects.</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/wake.png" target="_blank" rel="noopener"><img src="static/figures/wake.png" alt="Wake effect between an upstream and a downstream turbine" loading="lazy"></a>
+        <a href="static/figures/wake.png" target="_blank" rel="noopener"><img src="static/figures/wake.png" alt="Wake effect between an upstream and a downstream turbine"></a>
         <figcaption>Wake effect from the upstream turbine reducing wind speed and impacting downstream turbine performance.</figcaption>
       </figure>
     </div>
     <h3 class="fig-group">Offshore market and turbine upscaling</h3>
     <div class="fig-grid">
       <figure>
-        <a href="static/figures/upscale.png" target="_blank" rel="noopener"><img src="static/figures/upscale.png" alt="Component mass distribution from 5 to 20 MW" loading="lazy"></a>
+        <a href="static/figures/upscale.png" target="_blank" rel="noopener"><img src="static/figures/upscale.png" alt="Component mass distribution from 5 to 20 MW"></a>
         <figcaption>Component mass distribution (%) for turbines from 5 to 20 MW, highlighting the impact of upscaling on blade and tower mass (data: Ashuri et al., 2016).</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/offshore_capacities.png" target="_blank" rel="noopener"><img src="static/figures/offshore_capacities.png" alt="Global average offshore turbine capacity, hub height and rotor diameter" loading="lazy"></a>
+        <a href="static/figures/offshore_capacities.png" target="_blank" rel="noopener"><img src="static/figures/offshore_capacities.png" alt="Global average offshore turbine capacity, hub height and rotor diameter"></a>
         <figcaption>Global average OWT capacities, hub heights, and rotor diameters (data: DOE, 2023).</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/distance_depth.png" target="_blank" rel="noopener"><img src="static/figures/distance_depth.png" alt="Offshore wind projects by distance to shore and water depth" loading="lazy"></a>
+        <a href="static/figures/distance_depth.png" target="_blank" rel="noopener"><img src="static/figures/distance_depth.png" alt="Offshore wind projects by distance to shore and water depth"></a>
         <figcaption>Global offshore wind energy projects by distance to shore (km) and water depth (m) in 2022 (data: DOE, 2023).</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/cumulative_offshore.png" target="_blank" rel="noopener"><img src="static/figures/cumulative_offshore.png" alt="Estimated cumulative offshore wind capacity by country" loading="lazy"></a>
+        <a href="static/figures/cumulative_offshore.png" target="_blank" rel="noopener"><img src="static/figures/cumulative_offshore.png" alt="Estimated cumulative offshore wind capacity by country"></a>
         <figcaption>Estimated cumulative installed offshore wind capacity (GW) by country, based on developer-announced commercial operation dates (data: DOE, 2023).</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/cumulative_floating_offshore.png" target="_blank" rel="noopener"><img src="static/figures/cumulative_floating_offshore.png" alt="Estimated cumulative floating offshore wind capacity by country" loading="lazy"></a>
+        <a href="static/figures/cumulative_floating_offshore.png" target="_blank" rel="noopener"><img src="static/figures/cumulative_floating_offshore.png" alt="Estimated cumulative floating offshore wind capacity by country"></a>
         <figcaption>Estimated cumulative installed floating offshore wind capacity (GW) by country, based on announced commercial operation dates (data: DOE, 2023).</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/cumulative_floating_offshore_ent.png" target="_blank" rel="noopener"><img src="static/figures/cumulative_floating_offshore_ent.png" alt="Long-term floating offshore wind deployment projections" loading="lazy"></a>
+        <a href="static/figures/cumulative_floating_offshore_ent.png" target="_blank" rel="noopener"><img src="static/figures/cumulative_floating_offshore_ent.png" alt="Long-term floating offshore wind deployment projections"></a>
         <figcaption>Projections of long-term global cumulative floating offshore wind deployment (GW) by various independent groups (data: DOE, 2023).</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/substructures_operating.png" target="_blank" rel="noopener"><img src="static/figures/substructures_operating.png" alt="Offshore substructure capacity, operating projects" loading="lazy"></a>
+        <a href="static/figures/substructures_operating.png" target="_blank" rel="noopener"><img src="static/figures/substructures_operating.png" alt="Offshore substructure capacity, operating projects"></a>
         <figcaption>Global offshore wind substructure capacity (MW) by substructure type in 2022: operating projects (data: DOE, 2023).</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/substructures_announced.png" target="_blank" rel="noopener"><img src="static/figures/substructures_announced.png" alt="Offshore substructure capacity, announced projects" loading="lazy"></a>
+        <a href="static/figures/substructures_announced.png" target="_blank" rel="noopener"><img src="static/figures/substructures_announced.png" alt="Offshore substructure capacity, announced projects"></a>
         <figcaption>Global offshore wind substructure capacity (MW) by substructure type in 2022: announced future projects (data: DOE, 2023).</figcaption>
       </figure>
     </div>
     <h3 class="fig-group">Optimization studies review (32 studies: onshore towers, offshore towers, offshore foundations)</h3>
     <div class="fig-grid">
       <figure>
-        <a href="static/figures/number_studies_turbine_capacity.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_turbine_capacity.png" alt="Number of studies by turbine capacity" loading="lazy"></a>
+        <a href="static/figures/number_studies_turbine_capacity.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_turbine_capacity.png" alt="Number of studies by turbine capacity"></a>
         <figcaption>Number of studies by turbine capacity (MW).</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/number_studies_turbine_model.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_turbine_model.png" alt="Number of studies by turbine model" loading="lazy"></a>
+        <a href="static/figures/number_studies_turbine_model.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_turbine_model.png" alt="Number of studies by turbine model"></a>
         <figcaption>Number of studies by turbine model.</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/number_studies_tower_type.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_tower_type.png" alt="Number of studies by tower design type" loading="lazy"></a>
+        <a href="static/figures/number_studies_tower_type.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_tower_type.png" alt="Number of studies by tower design type"></a>
         <figcaption>Number of studies by tower design type.</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/number_studies_software.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_software.png" alt="Number of studies by software type" loading="lazy"></a>
+        <a href="static/figures/number_studies_software.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_software.png" alt="Number of studies by software type"></a>
         <figcaption>Number of studies by software type: (a) FEA; (b) AHSE; (c) TO.</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/number_studies_method.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_method.png" alt="Number of studies by optimization method" loading="lazy"></a>
+        <a href="static/figures/number_studies_method.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_method.png" alt="Number of studies by optimization method"></a>
         <figcaption>Number of studies by optimization method.</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/number_studies_obj_func.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_obj_func.png" alt="Number of studies by objective function" loading="lazy"></a>
+        <a href="static/figures/number_studies_obj_func.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_obj_func.png" alt="Number of studies by objective function"></a>
         <figcaption>Number of studies by types of objective function variables targeted.</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/number_studies_design_var.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_design_var.png" alt="Number of studies by design variables" loading="lazy"></a>
+        <a href="static/figures/number_studies_design_var.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_design_var.png" alt="Number of studies by design variables"></a>
         <figcaption>Number of studies by design variables types using the tubular steel design.</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/number_studies_constrains.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_constrains.png" alt="Number of studies by design constraints" loading="lazy"></a>
+        <a href="static/figures/number_studies_constrains.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_constrains.png" alt="Number of studies by design constraints"></a>
         <figcaption>Number of studies by design constraints type.</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/number_studies_loads.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_loads.png" alt="Number of studies by load type" loading="lazy"></a>
+        <a href="static/figures/number_studies_loads.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_loads.png" alt="Number of studies by load type"></a>
         <figcaption>Number of studies by load type.</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/number_studies_dlc.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_dlc.png" alt="Number of studies by design load case" loading="lazy"></a>
+        <a href="static/figures/number_studies_dlc.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_dlc.png" alt="Number of studies by design load case"></a>
         <figcaption>Number of studies by DLC.</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/number_studies_analysis.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_analysis.png" alt="Number of studies by analysis type" loading="lazy"></a>
+        <a href="static/figures/number_studies_analysis.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_analysis.png" alt="Number of studies by analysis type"></a>
         <figcaption>Number of studies by analysis type: (a) Original Geometry; (b) Optimized Geometry.</figcaption>
       </figure>
       <figure>
-        <a href="static/figures/number_studies_analysis_vs_analysis.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_analysis_vs_analysis.png" alt="Analyses on original versus optimized geometries" loading="lazy"></a>
+        <a href="static/figures/number_studies_analysis_vs_analysis.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_analysis_vs_analysis.png" alt="Analyses on original versus optimized geometries"></a>
         <figcaption>Number of studies based on different combinations of the number of analyses performed on original and optimized geometries.</figcaption>
       </figure>
     </div>
