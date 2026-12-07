@@ -85,3 +85,24 @@ figure img { width:100%; height:auto; display:block; border-radius:6px; }
   .ctrl-row { flex-direction:column; align-items:stretch; gap:0.3rem; }
   .ctrl-label { flex:none; }
 }
+/* ---------- motion (enhancement only; see motion.js) ---------- */
+.js-motion .reveal { opacity:0; transform:translateY(18px); transition:opacity 0.6s ease, transform 0.6s ease; }
+.js-motion .reveal.is-in { opacity:1; transform:none; }
+.plot { transition:opacity 0.5s ease; }
+.take-card .stat { font-size:2.4rem; font-weight:800; line-height:1; color:var(--navy); font-variant-numeric:tabular-nums; margin:0.25rem 0 0.1rem; }
+.take-card.is-ai .stat { color:var(--red); }
+.take-card .stat .unit { font-size:1.1rem; font-weight:700; color:var(--ink-2); margin-left:0.15rem; }
+.take-card .stat .arrow { font-size:1.4rem; color:var(--ink-2); margin:0 0.35rem; }
+.clip { margin:1.5rem auto 0; max-width:760px; }
+.clip video { width:100%; display:block; border-radius:8px; border:1px solid #e2e8f0; background:#efe6d6; }
+.clip-pair { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:1.25rem; margin-top:1.5rem; }
+.clip-pair .clip { margin:0; }
+.fig-grid figure a, .clip video { transition:transform 0.2s ease, box-shadow 0.2s ease; }
+.fig-grid figure a:hover { transform:translateY(-2px); box-shadow:0 8px 20px rgba(41,67,102,0.14); }
+.ai-card:hover { border-top-color:var(--red); }
+.ai-card .ai-img { transition:transform 0.3s ease; }
+.ai-card:hover .ai-img { transform:scale(1.03); }
+@media (prefers-reduced-motion: reduce) {
+  .fig-grid figure a, .ai-card, .ai-card .ai-img, .plot { transition:none !important; }
+  .fig-grid figure a:hover, .ai-card:hover, .ai-card:hover .ai-img { transform:none !important; }
+}

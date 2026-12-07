@@ -11,10 +11,11 @@
   <link rel="icon" type="image/png" href="static/logos/logo_float.png">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="static/css/style.css?v=202612071800">
+  <link rel="stylesheet" href="static/css/style.css?v=202612071930">
   <script defer src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
   <script defer src="static/js/data.js?v=202612071200"></script>
-  <script defer src="static/js/app.js?v=202612071200"></script>
+  <script defer src="static/js/app.js?v=202612071930"></script>
+  <script defer src="static/js/motion.js?v=202612071930"></script>
 </head>
 <body>
 
@@ -96,11 +97,13 @@
     <div class="take-grid">
       <div class="box take-card">
         <span class="eyebrow">Upscaling</span>
+        <p class="stat"><span class="count" data-to="55">55</span><span class="unit">%</span><span class="arrow" aria-hidden="true">&rarr;</span><span class="count" data-to="71">71</span><span class="unit">%</span></p>
         <p class="key">Towers drive the cost of upscaling</p>
         <p>From 5 MW to 20 MW, the tower's share of turbine mass grows from 55.4% to 70.6%, and its cost share from 7.0% to 15.6%, the largest cost impact of any component.</p>
       </div>
       <div class="box take-card">
         <span class="eyebrow">Literature review</span>
+        <p class="stat"><span class="count" data-to="32">32</span><span class="unit">studies</span></p>
         <p class="key">32 optimization studies</p>
         <p>15 on onshore towers, 10 on offshore towers and 7 on topology optimization of offshore foundations, compared by turbine, software, loads, method, design variables, constraints and analyses.</p>
       </div>
@@ -111,11 +114,13 @@
       </div>
       <div class="box take-card">
         <span class="eyebrow">Gap</span>
+        <p class="stat"><span class="count" data-to="11">11</span><span class="unit">of 32</span></p>
         <p class="key">Fatigue in only 11 of 32</p>
         <p>Minimum fatigue life constraints appear in about 34% of the reviewed studies (11 out of 32), even though towers must endure repeated loading cycles over their lifetime.</p>
       </div>
       <div class="box take-card is-ai" style="grid-column:1 / -1;">
         <span class="eyebrow">Outlook</span>
+        <p class="stat"><span class="count" data-to="7">7</span><span class="unit">directions</span></p>
         <p class="key">Seven AI-driven directions</p>
         <p>Datasets, surrogate models, multiphysics simulations, digital twins, generative AI, materials and manufacturing, and tower design within wind farms, aimed at higher design efficiency and lower computational cost for resilient, scalable towers.</p>
       </div>
@@ -188,6 +193,22 @@
         <figcaption>Wake effect from the upstream turbine reducing wind speed and impacting downstream turbine performance.</figcaption>
       </figure>
     </div>
+    <div class="clip-pair">
+      <figure class="clip">
+        <video autoplay muted loop playsinline preload="metadata" poster="static/videos/clip_supports_poster.jpg" aria-label="Animation of offshore support types from shallow to deep water">
+          <source src="static/videos/clip_supports.webm" type="video/webm">
+          <source src="static/videos/clip_supports.mp4" type="video/mp4">
+        </video>
+        <figcaption>From the video: fixed-bottom supports in shallow water, floating spar, semi-submersible and tension-leg platforms in deeper water.</figcaption>
+      </figure>
+      <figure class="clip">
+        <video autoplay muted loop playsinline preload="metadata" poster="static/videos/clip_loads_poster.jpg" aria-label="Animation of the loads acting on a floating wind turbine tower">
+          <source src="static/videos/clip_loads.webm" type="video/webm">
+          <source src="static/videos/clip_loads.mp4" type="video/mp4">
+        </video>
+        <figcaption>From the video: wind on the rotor, waves on the platform and gravity all load the tower.</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
@@ -196,6 +217,22 @@
   <div class="container is-max-desktop">
     <h2 class="title is-3 has-text-centered" style="margin-bottom:0.5rem;">Optimization studies</h2>
     <p class="topic-intro has-text-centered">The review analyses 32 optimization studies of onshore towers, offshore towers and offshore foundations, covering turbine models, design variables, objectives, constraints, loads and methods.</p>
+    <div class="clip-pair" style="margin:0 0 1.5rem;">
+      <figure class="clip">
+        <video autoplay muted loop playsinline preload="metadata" poster="static/videos/clip_loop_poster.jpg" aria-label="Animation of the tower design optimization loop">
+          <source src="static/videos/clip_loop.webm" type="video/webm">
+          <source src="static/videos/clip_loop.mp4" type="video/mp4">
+        </video>
+        <figcaption>From the video: each optimization pass changes the geometry, computes loads, runs the analysis and checks the limits.</figcaption>
+      </figure>
+      <figure class="clip">
+        <video autoplay muted loop playsinline preload="metadata" poster="static/videos/clip_studies_poster.jpg" aria-label="Animation of the 32 reviewed studies split by group">
+          <source src="static/videos/clip_studies.webm" type="video/webm">
+          <source src="static/videos/clip_studies.mp4" type="video/mp4">
+        </video>
+        <figcaption>From the video: the 32 reviewed studies split into 15 onshore towers, 10 offshore towers and 7 offshore foundations.</figcaption>
+      </figure>
+    </div>
     <p class="has-text-centered explore-lead">Counts from the review's study tables. Pick a category and a group; hover a bar for the numbers.</p>
     <div class="box explore-box">
       <div class="ctrl-row">
@@ -285,6 +322,13 @@
   <div class="container is-max-desktop">
     <h2 class="title is-3 has-text-centered" style="margin-bottom:0.5rem;">AI-driven future directions</h2>
     <p class="topic-intro has-text-centered">Seven directions where artificial intelligence can make tower design faster, more reliable and more sustainable.</p>
+    <figure class="clip" style="margin:0 auto 1.75rem;">
+        <video autoplay muted loop playsinline preload="metadata" poster="static/videos/clip_directions_poster.jpg" aria-label="Animation stepping through the seven AI-driven directions">
+          <source src="static/videos/clip_directions.webm" type="video/webm">
+          <source src="static/videos/clip_directions.mp4" type="video/mp4">
+        </video>
+        <figcaption>From the video: the seven AI directions, one at a time.</figcaption>
+      </figure>
     <div class="ai-grid">
       <div class="box ai-card"><img class="ai-img" src="static/figures/directions/dir1.png" alt="Illustration: Datasets" loading="lazy"><span class="ai-icon c-navy" aria-hidden="true"><i class="fas fa-database"></i></span><span class="num">01</span><h3>Datasets</h3><p>Hybrid datasets that combine physics-based synthetic simulations with real-world measurements.</p></div>
       <div class="box ai-card"><img class="ai-img" src="static/figures/directions/dir2.png" alt="Illustration: Surrogate models" loading="lazy"><span class="ai-icon c-red" aria-hidden="true"><i class="fas fa-gauge-high"></i></span><span class="num">02</span><h3>Surrogate models</h3><p>Physics-embedded learning, such as PINNs and operator learning, for fast and accurate structural analysis.</p></div>

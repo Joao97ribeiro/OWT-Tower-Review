@@ -151,9 +151,21 @@
   }
 
   function init() {
-    drawStudies();
-    drawMarket();
-    drawUpscale();
+    /* Render each chart when it scrolls into view so it animates in. */
+    var lazy = [["study-plot", drawStudies], ["market-plot", drawMarket], ["upscale-plot", drawUpscale]];
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) { return; }
+          io.unobserve(e.target);
+          e.target.classList.add("plot-in");
+          lazy.forEach(function (l) { if (l[0] === e.target.id) { l[1](); } });
+        });
+      }, { rootMargin: "0px 0px -10% 0px" });
+      lazy.forEach(function (l) { io.observe(document.getElementById(l[0])); });
+    } else {
+      lazy.forEach(function (l) { l[1](); });
+    }
     logEl.addEventListener("change", function () { logy = logEl.checked; drawMarket(); });
   }
   if (document.readyState === "loading") { document.addEventListener("DOMContentLoaded", init); }
