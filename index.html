@@ -12,6 +12,9 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="static/css/style.css">
+  <script defer src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <script defer src="static/js/data.js?v=202612070700"></script>
+  <script defer src="static/js/app.js?v=202612070700"></script>
 </head>
 <body>
 
@@ -120,8 +123,39 @@
   </div>
 </section>
 
+<!-- ============ EXPLORE (interactive) ============ -->
+<section class="section has-background-light" id="explore">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered" style="margin-bottom:0.5rem;">Explore the 32 Studies</h2>
+    <p class="has-text-centered explore-lead">Counts from the review's study tables. Pick a category and a group; hover a bar for the numbers.</p>
+    <div class="box explore-box">
+      <div class="seg" id="study-cats" role="group" aria-label="Category"></div>
+      <div class="seg seg-groups" id="study-groups" role="group" aria-label="Group"></div>
+      <p class="explore-note" id="study-note"></p>
+      <div id="study-plot" class="plot" aria-label="Number of studies by category"></div>
+    </div>
+
+    <div class="explore-two">
+      <div class="box explore-box">
+        <span class="eyebrow">Market outlook</span>
+        <h3 class="explore-h">Offshore wind capacity</h3>
+        <div class="seg" id="market-views" role="group" aria-label="Market view"></div>
+        <label class="checkbox explore-log"><input type="checkbox" id="market-log"> Log scale</label>
+        <div id="market-plot" class="plot" aria-label="Offshore wind capacity outlook"></div>
+        <p class="explore-src">59.0 GW installed in 2022 and more than 182 GW by 2028 (DOE, 2023); 379.5 GW (BNEF) and 394.4 GW (4C Offshore) forecast for 2032. Floating: 7957 MW by 2028 and 39385 MW by 2030 from announced projects; long-term projections from 10 GW by 2030 to 300 GW by 2050.</p>
+      </div>
+      <div class="box explore-box">
+        <span class="eyebrow">Upscaling</span>
+        <h3 class="explore-h">The tower's share, 5 MW vs 20 MW</h3>
+        <div id="upscale-plot" class="plot" aria-label="Tower mass and cost share at 5 and 20 MW"></div>
+        <p class="explore-src">Tower mass share rises from 55.4% to 70.6% and its cost share from 7.0% to 15.6%, the largest cost impact of any component (Ashuri et al., 2016).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ AI DIRECTIONS ============ -->
-<section class="section has-background-light">
+<section class="section">
   <div class="container is-max-desktop">
     <h2 class="title is-3 has-text-centered" style="margin-bottom:2rem;">Seven AI-Driven Future Directions</h2>
     <div class="ai-grid">
@@ -141,12 +175,31 @@
   <div class="container is-max-desktop">
     <h2 class="title is-3">Figures</h2>
     <p>Charts produced for the review. Click any figure to open it at full size.</p>
-    <h3 class="fig-group">Offshore market and turbine upscaling</h3>
+    <h3 class="fig-group">Tower, support structure and load types</h3>
     <div class="fig-grid">
       <figure>
         <a href="static/figures/towers_type.png" target="_blank" rel="noopener"><img src="static/figures/towers_type.png" alt="Types of design for wind turbine towers" loading="lazy"></a>
         <figcaption>Types of design for wind turbine towers: (a) Lattice, (b) Tubular Steel, (c) Concrete, and (d) Hybrid.</figcaption>
       </figure>
+      <figure>
+        <a href="static/figures/support_types.png" target="_blank" rel="noopener"><img src="static/figures/support_types.png" alt="Types of support structures for onshore and offshore wind turbines" loading="lazy"></a>
+        <figcaption>Types of support structures for wind turbines, Onshore: (a) Concrete Slab; and Offshore: (b) Gravity, (c) Monopile, (d) Suction Bucket, (e) Tripod, (f) Jacket, and (g) Floating.</figcaption>
+      </figure>
+      <figure>
+        <a href="static/figures/floating_types.png" target="_blank" rel="noopener"><img src="static/figures/floating_types.png" alt="Types of floating support structures" loading="lazy"></a>
+        <figcaption>Types of support structures for floating offshore wind turbines: (a) Semi-submersible, (b) Spar Buoy, (c) Tension-Leg Platform, and (d) Barge.</figcaption>
+      </figure>
+      <figure>
+        <a href="static/figures/tower_loads.png" target="_blank" rel="noopener"><img src="static/figures/tower_loads.png" alt="Types of loads on a wind turbine tower" loading="lazy"></a>
+        <figcaption>Types of loads on a wind turbine tower: wind loads, aerodynamics loads, hydrodynamic loads, gravitational loads, and in some cases, ice loads and earthquake effects.</figcaption>
+      </figure>
+      <figure>
+        <a href="static/figures/wake.png" target="_blank" rel="noopener"><img src="static/figures/wake.png" alt="Wake effect between an upstream and a downstream turbine" loading="lazy"></a>
+        <figcaption>Wake effect from the upstream turbine reducing wind speed and impacting downstream turbine performance.</figcaption>
+      </figure>
+    </div>
+    <h3 class="fig-group">Offshore market and turbine upscaling</h3>
+    <div class="fig-grid">
       <figure>
         <a href="static/figures/upscale.png" target="_blank" rel="noopener"><img src="static/figures/upscale.png" alt="Component mass distribution from 5 to 20 MW" loading="lazy"></a>
         <figcaption>Component mass distribution (%) for turbines from 5 to 20 MW, highlighting the impact of upscaling on blade and tower mass (data: Ashuri et al., 2016).</figcaption>
@@ -187,8 +240,16 @@
         <figcaption>Number of studies by turbine capacity (MW).</figcaption>
       </figure>
       <figure>
+        <a href="static/figures/number_studies_turbine_model.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_turbine_model.png" alt="Number of studies by turbine model" loading="lazy"></a>
+        <figcaption>Number of studies by turbine model.</figcaption>
+      </figure>
+      <figure>
         <a href="static/figures/number_studies_tower_type.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_tower_type.png" alt="Number of studies by tower design type" loading="lazy"></a>
         <figcaption>Number of studies by tower design type.</figcaption>
+      </figure>
+      <figure>
+        <a href="static/figures/number_studies_software.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_software.png" alt="Number of studies by software type" loading="lazy"></a>
+        <figcaption>Number of studies by software type: (a) FEA; (b) AHSE; (c) TO.</figcaption>
       </figure>
       <figure>
         <a href="static/figures/number_studies_method.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_method.png" alt="Number of studies by optimization method" loading="lazy"></a>
@@ -213,6 +274,10 @@
       <figure>
         <a href="static/figures/number_studies_dlc.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_dlc.png" alt="Number of studies by design load case" loading="lazy"></a>
         <figcaption>Number of studies by DLC.</figcaption>
+      </figure>
+      <figure>
+        <a href="static/figures/number_studies_analysis.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_analysis.png" alt="Number of studies by analysis type" loading="lazy"></a>
+        <figcaption>Number of studies by analysis type: (a) Original Geometry; (b) Optimized Geometry.</figcaption>
       </figure>
       <figure>
         <a href="static/figures/number_studies_analysis_vs_analysis.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_analysis_vs_analysis.png" alt="Analyses on original versus optimized geometries" loading="lazy"></a>
