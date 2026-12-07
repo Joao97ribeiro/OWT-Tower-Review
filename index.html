@@ -11,7 +11,7 @@
   <link rel="icon" type="image/png" href="static/logos/logo_float.png">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="static/css/style.css?v=202612071200">
+  <link rel="stylesheet" href="static/css/style.css?v=202612071500">
   <script defer src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
   <script defer src="static/js/data.js?v=202612071200"></script>
   <script defer src="static/js/app.js?v=202612071200"></script>
@@ -123,84 +123,11 @@
   </div>
 </section>
 
-<!-- ============ EXPLORE (interactive) ============ -->
-<section class="section has-background-light" id="explore">
+<!-- ============ TOPIC: UPSCALING AND THE OFFSHORE MARKET ============ -->
+<section class="section has-background-light" id="market">
   <div class="container is-max-desktop">
-    <h2 class="title is-3 has-text-centered" style="margin-bottom:0.5rem;">Explore the 32 Studies</h2>
-    <p class="has-text-centered explore-lead">Counts from the review's study tables. Pick a category and a group; hover a bar for the numbers.</p>
-    <div class="box explore-box">
-      <div class="ctrl-row">
-        <span class="ctrl-label" id="study-cats-label">Category</span>
-        <div class="seg seg-scroll" id="study-cats" role="group" aria-labelledby="study-cats-label"></div>
-      </div>
-      <div class="ctrl-row">
-        <span class="ctrl-label" id="study-groups-label">Group</span>
-        <div class="buttons has-addons seg-addons" id="study-groups" role="group" aria-labelledby="study-groups-label"></div>
-      </div>
-      <p class="explore-note" id="study-note"></p>
-      <div id="study-plot" class="plot" aria-label="Number of studies by category"></div>
-    </div>
-
-    <div class="explore-two">
-      <div class="box explore-box">
-        <span class="eyebrow">Market outlook</span>
-        <h3 class="explore-h">Offshore wind capacity</h3>
-        <div class="seg" id="market-views" role="group" aria-label="Market view"></div>
-        <label class="checkbox explore-log"><input type="checkbox" id="market-log"> Log scale</label>
-        <div id="market-plot" class="plot" aria-label="Offshore wind capacity outlook"></div>
-        <p class="explore-src">59.0 GW installed in 2022 and more than 182 GW by 2028 (DOE, 2023); 379.5 GW (BNEF) and 394.4 GW (4C Offshore) forecast for 2032. Floating: 7957 MW by 2028 and 39385 MW by 2030 from announced projects; long-term projections from 10 GW by 2030 to 300 GW by 2050.</p>
-      </div>
-      <div class="box explore-box">
-        <span class="eyebrow">Upscaling</span>
-        <h3 class="explore-h">The tower's share, 5 MW vs 20 MW</h3>
-        <div id="upscale-plot" class="plot" aria-label="Tower mass and cost share at 5 and 20 MW"></div>
-        <p class="explore-src">Tower mass share rises from 55.4% to 70.6% and its cost share from 7.0% to 15.6%, the largest cost impact of any component (Ashuri et al., 2016).</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ AI DIRECTIONS ============ -->
-<section class="section">
-  <div class="container is-max-desktop">
-    <h2 class="title is-3 has-text-centered" style="margin-bottom:2rem;">Seven AI-Driven Future Directions</h2>
-    <div class="ai-grid">
-      <div class="box ai-card"><span class="ai-icon c-navy" aria-hidden="true"><i class="fas fa-database"></i></span><span class="num">01</span><h3>Datasets</h3><p>Hybrid datasets that combine physics-based synthetic simulations with real-world measurements.</p></div>
-      <div class="box ai-card"><span class="ai-icon c-red" aria-hidden="true"><i class="fas fa-gauge-high"></i></span><span class="num">02</span><h3>Surrogate models</h3><p>Physics-embedded learning, such as PINNs and operator learning, for fast and accurate structural analysis.</p></div>
-      <div class="box ai-card"><span class="ai-icon c-teal" aria-hidden="true"><i class="fas fa-water"></i></span><span class="num">03</span><h3>Multiphysics simulations</h3><p>Physics-guided learning for coupled problems such as fluid-structure interaction in floating turbines.</p></div>
-      <div class="box ai-card"><span class="ai-icon c-teal2" aria-hidden="true"><i class="fas fa-clone"></i></span><span class="num">04</span><h3>Digital twins</h3><p>Adaptive, data-driven twins that link simulation and monitoring for predictive maintenance.</p></div>
-      <div class="box ai-card"><span class="ai-icon c-navy" aria-hidden="true"><i class="fas fa-shapes"></i></span><span class="num">05</span><h3>Generative AI</h3><p>GANs and VAEs that explore diverse tower designs under fatigue, strength, stress and buckling constraints.</p></div>
-      <div class="box ai-card"><span class="ai-icon c-grey" aria-hidden="true"><i class="fas fa-cubes"></i></span><span class="num">06</span><h3>Materials and manufacturing</h3><p>AI-driven discovery of lightweight, high-strength materials and 3D printing of complex tower geometries.</p></div>
-      <div class="box ai-card"><span class="ai-icon c-red" aria-hidden="true"><i class="fas fa-fan"></i></span><span class="num">07</span><h3>Wind farms</h3><p>Tower height, diameter, wall thickness and taper tailored to wake effects, combining CFD with machine learning.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FIGURES ============ -->
-<section class="section">
-  <div class="container is-max-desktop">
-    <h2 class="title is-3">Figures</h2>
-    <p>Charts produced for the review. Click any figure to open it at full size.</p>
-    <h3 class="fig-group">Tower, support structure and load types</h3>
-    <div class="fig-grid">
-      <figure>
-        <a href="static/figures/towers_type.png" target="_blank" rel="noopener"><img src="static/figures/towers_type.png" alt="Types of design for wind turbine towers"></a>
-        <figcaption>Types of design for wind turbine towers: (a) Lattice, (b) Tubular Steel, (c) Concrete, and (d) Hybrid.</figcaption>
-      </figure>
-      <figure>
-        <a href="static/figures/floating_types.png" target="_blank" rel="noopener"><img src="static/figures/floating_types.png" alt="Types of floating support structures"></a>
-        <figcaption>Types of support structures for floating offshore wind turbines: (a) Semi-submersible, (b) Spar Buoy, (c) Tension-Leg Platform, and (d) Barge.</figcaption>
-      </figure>
-      <figure>
-        <a href="static/figures/tower_loads.png" target="_blank" rel="noopener"><img src="static/figures/tower_loads.png" alt="Types of loads on a wind turbine tower"></a>
-        <figcaption>Types of loads on a wind turbine tower: wind loads, aerodynamics loads, hydrodynamic loads, gravitational loads, and in some cases, ice loads and earthquake effects.</figcaption>
-      </figure>
-      <figure>
-        <a href="static/figures/wake.png" target="_blank" rel="noopener"><img src="static/figures/wake.png" alt="Wake effect between an upstream and a downstream turbine"></a>
-        <figcaption>Wake effect from the upstream turbine reducing wind speed and impacting downstream turbine performance.</figcaption>
-      </figure>
-    </div>
-    <h3 class="fig-group">Offshore market and turbine upscaling</h3>
+    <h2 class="title is-3">Upscaling and the offshore market</h2>
+    <p class="topic-intro">Wind turbines keep growing in capacity, hub height and rotor size, and offshore wind is moving further from shore and into deeper waters, where floating substructures become the viable option. Click any figure to open it at full size.</p>
     <div class="fig-grid">
       <figure>
         <a href="static/figures/upscale.png" target="_blank" rel="noopener"><img src="static/figures/upscale.png" alt="Component mass distribution from 5 to 20 MW"></a>
@@ -235,7 +162,71 @@
         <figcaption>Global offshore wind substructure capacity (MW) by substructure type in 2022: announced future projects (data: DOE, 2023).</figcaption>
       </figure>
     </div>
-    <h3 class="fig-group">Optimization studies review (32 studies: onshore towers, offshore towers, offshore foundations)</h3>
+  </div>
+</section>
+
+<!-- ============ TOPIC: TOWERS, SUPPORTS AND LOADS ============ -->
+<section class="section" id="towers">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3">Towers, supports and loads</h2>
+    <p class="topic-intro">The tower carries the rotor-nacelle assembly and transfers aerodynamic, hydrodynamic and gravitational loads to the support structure, so its design depends on the tower type, the support concept and the wake conditions.</p>
+    <div class="fig-grid">
+      <figure>
+        <a href="static/figures/towers_type.png" target="_blank" rel="noopener"><img src="static/figures/towers_type.png" alt="Types of design for wind turbine towers"></a>
+        <figcaption>Types of design for wind turbine towers: (a) Lattice, (b) Tubular Steel, (c) Concrete, and (d) Hybrid.</figcaption>
+      </figure>
+      <figure>
+        <a href="static/figures/floating_types.png" target="_blank" rel="noopener"><img src="static/figures/floating_types.png" alt="Types of floating support structures"></a>
+        <figcaption>Types of support structures for floating offshore wind turbines: (a) Semi-submersible, (b) Spar Buoy, (c) Tension-Leg Platform, and (d) Barge.</figcaption>
+      </figure>
+      <figure>
+        <a href="static/figures/tower_loads.png" target="_blank" rel="noopener"><img src="static/figures/tower_loads.png" alt="Types of loads on a wind turbine tower"></a>
+        <figcaption>Types of loads on a wind turbine tower: wind loads, aerodynamics loads, hydrodynamic loads, gravitational loads, and in some cases, ice loads and earthquake effects.</figcaption>
+      </figure>
+      <figure>
+        <a href="static/figures/wake.png" target="_blank" rel="noopener"><img src="static/figures/wake.png" alt="Wake effect between an upstream and a downstream turbine"></a>
+        <figcaption>Wake effect from the upstream turbine reducing wind speed and impacting downstream turbine performance.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOPIC: OPTIMIZATION STUDIES (interactive explorer + charts) ============ -->
+<section class="section has-background-light" id="explore">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered" style="margin-bottom:0.5rem;">Optimization studies</h2>
+    <p class="topic-intro has-text-centered">The review analyses 32 optimization studies of onshore towers, offshore towers and offshore foundations, covering turbine models, design variables, objectives, constraints, loads and methods.</p>
+    <p class="has-text-centered explore-lead">Counts from the review's study tables. Pick a category and a group; hover a bar for the numbers.</p>
+    <div class="box explore-box">
+      <div class="ctrl-row">
+        <span class="ctrl-label" id="study-cats-label">Category</span>
+        <div class="seg seg-scroll" id="study-cats" role="group" aria-labelledby="study-cats-label"></div>
+      </div>
+      <div class="ctrl-row">
+        <span class="ctrl-label" id="study-groups-label">Group</span>
+        <div class="buttons has-addons seg-addons" id="study-groups" role="group" aria-labelledby="study-groups-label"></div>
+      </div>
+      <p class="explore-note" id="study-note"></p>
+      <div id="study-plot" class="plot" aria-label="Number of studies by category"></div>
+    </div>
+
+    <div class="explore-two">
+      <div class="box explore-box">
+        <span class="eyebrow">Market outlook</span>
+        <h3 class="explore-h">Offshore wind capacity</h3>
+        <div class="seg" id="market-views" role="group" aria-label="Market view"></div>
+        <label class="checkbox explore-log"><input type="checkbox" id="market-log"> Log scale</label>
+        <div id="market-plot" class="plot" aria-label="Offshore wind capacity outlook"></div>
+        <p class="explore-src">59.0 GW installed in 2022 and more than 182 GW by 2028 (DOE, 2023); 379.5 GW (BNEF) and 394.4 GW (4C Offshore) forecast for 2032. Floating: 7957 MW by 2028 and 39385 MW by 2030 from announced projects; long-term projections from 10 GW by 2030 to 300 GW by 2050.</p>
+      </div>
+      <div class="box explore-box">
+        <span class="eyebrow">Upscaling</span>
+        <h3 class="explore-h">The tower's share, 5 MW vs 20 MW</h3>
+        <div id="upscale-plot" class="plot" aria-label="Tower mass and cost share at 5 and 20 MW"></div>
+        <p class="explore-src">Tower mass share rises from 55.4% to 70.6% and its cost share from 7.0% to 15.6%, the largest cost impact of any component (Ashuri et al., 2016).</p>
+      </div>
+    </div>
+    <h3 class="fig-group">Number of studies by category</h3>
     <div class="fig-grid">
       <figure>
         <a href="static/figures/number_studies_turbine_capacity.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_turbine_capacity.png" alt="Number of studies by turbine capacity"></a>
@@ -285,6 +276,23 @@
         <a href="static/figures/number_studies_analysis_vs_analysis.png" target="_blank" rel="noopener"><img src="static/figures/number_studies_analysis_vs_analysis.png" alt="Analyses on original versus optimized geometries"></a>
         <figcaption>Number of studies based on different combinations of the number of analyses performed on original and optimized geometries.</figcaption>
       </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AI DIRECTIONS ============ -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered" style="margin-bottom:0.5rem;">AI-driven future directions</h2>
+    <p class="topic-intro has-text-centered">Seven directions where artificial intelligence can make tower design faster, more reliable and more sustainable.</p>
+    <div class="ai-grid">
+      <div class="box ai-card"><img class="ai-img" src="static/figures/directions/dir1.png" alt="Illustration: Datasets" loading="lazy"><span class="ai-icon c-navy" aria-hidden="true"><i class="fas fa-database"></i></span><span class="num">01</span><h3>Datasets</h3><p>Hybrid datasets that combine physics-based synthetic simulations with real-world measurements.</p></div>
+      <div class="box ai-card"><img class="ai-img" src="static/figures/directions/dir2.png" alt="Illustration: Surrogate models" loading="lazy"><span class="ai-icon c-red" aria-hidden="true"><i class="fas fa-gauge-high"></i></span><span class="num">02</span><h3>Surrogate models</h3><p>Physics-embedded learning, such as PINNs and operator learning, for fast and accurate structural analysis.</p></div>
+      <div class="box ai-card"><img class="ai-img" src="static/figures/directions/dir3.png" alt="Illustration: Multiphysics simulations" loading="lazy"><span class="ai-icon c-teal" aria-hidden="true"><i class="fas fa-water"></i></span><span class="num">03</span><h3>Multiphysics simulations</h3><p>Physics-guided learning for coupled problems such as fluid-structure interaction in floating turbines.</p></div>
+      <div class="box ai-card"><img class="ai-img" src="static/figures/directions/dir4.png" alt="Illustration: Digital twins" loading="lazy"><span class="ai-icon c-teal2" aria-hidden="true"><i class="fas fa-clone"></i></span><span class="num">04</span><h3>Digital twins</h3><p>Adaptive, data-driven twins that link simulation and monitoring for predictive maintenance.</p></div>
+      <div class="box ai-card"><img class="ai-img" src="static/figures/directions/dir5.png" alt="Illustration: Generative AI" loading="lazy"><span class="ai-icon c-navy" aria-hidden="true"><i class="fas fa-shapes"></i></span><span class="num">05</span><h3>Generative AI</h3><p>GANs and VAEs that explore diverse tower designs under fatigue, strength, stress and buckling constraints.</p></div>
+      <div class="box ai-card"><img class="ai-img" src="static/figures/directions/dir6.png" alt="Illustration: Materials and manufacturing" loading="lazy"><span class="ai-icon c-grey" aria-hidden="true"><i class="fas fa-cubes"></i></span><span class="num">06</span><h3>Materials and manufacturing</h3><p>AI-driven discovery of lightweight, high-strength materials and 3D printing of complex tower geometries.</p></div>
+      <div class="box ai-card"><img class="ai-img" src="static/figures/directions/dir7.png" alt="Illustration: Wind farms" loading="lazy"><span class="ai-icon c-red" aria-hidden="true"><i class="fas fa-fan"></i></span><span class="num">07</span><h3>Wind farms</h3><p>Tower height, diameter, wall thickness and taper tailored to wake effects, combining CFD with machine learning.</p></div>
     </div>
   </div>
 </section>
